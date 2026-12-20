@@ -1,0 +1,12 @@
+{
+    "name": "PlaneImagePluginFixed",
+    "version_number": "2.0.2",
+    "website_url": "https://github.com/ChibiOne/talespire-plane-image-plugin",
+    "description": "LordAshes' Plane Image Plugin (images and videos on the board), fixed for the current TaleSpire: its add/replace prompts work again and planes no longer vanish when the board's origin is off screen.",
+    "dependencies": [
+        "LordAshes-AssetDataPlugin-3.4.0",
+        "LordAshes-FileAccessPlugin-1.4.1",
+        "LordAshes-LoggingPlugin-2.0.1",
+        "LordAshes-ReflectionPlugin-1.0.5"
+    ]
+}
